@@ -1,4 +1,1 @@
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Basic-Auth = "walsh:Aa123456.#"
+# Basic Auth is handled by netlify/edge-functions/auth.ts
